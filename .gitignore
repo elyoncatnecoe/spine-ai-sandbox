@@ -1,0 +1,10 @@
+# Runtime artifacts - never commit (especially no license data)
+javaprefs/
+home/
+_baseline_userdir.json
+*.log
+
+# local test/scratch
+_selftest*/
+_test_out/
+_probe*/
